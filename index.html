@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Jelly Sort 3D – Cube Jam | Renkli jelly küpler, akıcı eşleştirme bulmacaları ve eğlenceli oyun deneyimi – Curricuovasystems</title>
+    <meta name="description" content="Jelly Sort 3D – Cube Jam, renkli jelly küplerle dolu eğlenceli bir eşleştirme ve sıralama bulmacası sunar. Küpleri doğru sıraya diz, seviyeleri tamamla ve rahatlatıcı fakat bir o kadar da bağımlılık yapan oyun deneyiminin keyfini çıkar." />
+    <meta name="keywords" content="Jelly Sort 3D, Cube Jam, jelly küpler, renkli küp sıralama, bulmaca oyunu, eşleştirme oyunu, rahatlatıcı bulmacalar, casual puzzle, 3D küp düzenleme, seviyeleri tamamlama, mobil bulmaca, eğlenceli sıralama oyunu" />
+    <meta content="Curricuovasystems Studios" name="author" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="./style.css" rel="stylesheet" />
+    <link href="./assets/main-logo.png" rel="icon" sizes="any" type="image/svg+xml"/>
+    <link href="./assets/main-logo.png" rel="apple-touch-icon" />
+    <link href="/site.webmanifest" rel="manifest" />
+  </head>
+  <body>
+  <!-- Cookie Popup -->
+  <div class="cookie-popup" id="cookie-popup">
+
+    <!-- Jelly cubes -->
+    <div class="cookie-cube cc-1"></div>
+    <div class="cookie-cube cc-2"></div>
+    <div class="cookie-cube cc-3"></div>
+
+    <div class="cookie-content">
+
+      <h3>ÇEREZLER</h3>
+
+      <p>
+        Sitemiz, hizmetin daha iyi çalışmasını sağlamak,
+        trafiği analiz etmek ve temel site işlevlerini desteklemek için çerezleri kullanır.
+        Siteyi kullanmaya devam ederek, Gizlilik Politikamız doğrultusunda
+        çerez kullanımını kabul etmiş olursunuz.
+      </p>
+
+      <div class="cookie-buttons">
+        <button class="btn-accept" id="accept-cookies">Kabul ediyorum</button>
+        <button class="btn-refuse" id="refuse-cookies">Reddediyorum</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="#acasa" class="logo" data-jelly>
+        <div class="logo__img-wrapper">
+          <img alt="Curricuovasystems" src="./assets/main-logo.png" />
+        </div>
+        <span>Curricuovasystems</span>
+      </a>
+      <nav class="nav">
+        <a href="#acasa">Ana Sayfa</a>
+        <a href="#descriere">Açıklama</a>
+        <a href="#galerie">Galeri</a>
+        <a href="#fapte">Bilgiler</a>
+        <a href="#contact">İletişim</a>
+      </nav>
+      <div class="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <section class="hero" id="acasa">
+    <div class="hero-content">
+      <div class="hero-decoration hero-cube cube-1"></div>
+      <div class="hero-decoration hero-cube cube-2"></div>
+      <div class="hero-decoration hero-cube cube-3"></div>
+      <div class="hero-text-block">
+        <h1>Curricuovasystems - dünyasına hoş geldiniz!</h1>
+
+        <p>
+          Beyninizin sınırlarını zorlamaya hazır olun! Curricuovasystems, sezgisel dokunuşlarla ilerlediğiniz, fakat zekânızı giderek daha güçlü şekilde kullanmanızı gerektiren bir bulmaca dünyası sunar.  Her seçim önemlidir, her hamle oyunun kaderini değiştirebilir — doğru küpü seçmek, tıkanıklıkları çözmek ve panoyu temizlemek tamamen sizin stratejinize bağlıdır.
+        </p>
+
+        <p>
+          Jöle küpler arasında sıkışmış trafiği açın, mantığınızı kullanın ve karmaşık düzenleri çözerek zihinsel bir yolculuğa çıkın.
+        </p>
+
+        <p>
+          Hızlı kararlar, doğru hamleler ve güçlü hafıza — Jelly Sort 3D’de ustalığın anahtarıdır.
+        </p>
+
+        <p class="cta-text">
+          <strong>
+            Hazırsanız, renkleri eşleştirin. Sırayı bulun. Panoyu temizleyin.
+          </strong>
+        </p>
+
+        <a
+                class="steam-btn"
+                href="https://play.google.com/store/apps/details?id=com.lioncube.jelly.sort.cube.jam.puzzle.game&hl=tr"
+                target="_blank"
+        >
+          <img alt="Pobierz grę" src="./assets/play.svg" />
+        </a>
+      </div>
+      <div class="hero-side-image">
+        <img src="./assets/1.png" alt="Curricuovasystems artwork" />
+      </div>
+
+    </div>
+  </section>
+  <!-- Description Section -->
+  <section class="description" id="descriere">
+    <div class="description-content">
+      <div class="desc-cube cube-a"></div>
+      <div class="desc-cube cube-b"></div>
+      <div class="desc-cube cube-c"></div>
+      <div class="description-text">
+        <h2>Açıklama</h2>
+
+        <p class="subtitle">
+          Jöle küpler, mantık ve stratejinin birleştiği büyüleyici bir dünyaya dalın!
+        </p>
+
+        <p>
+          Jelly Sort 3D – Cube Jam’de amacınız; panodaki jöle küpleri doğru sırayla seçerek sıkışmayı çözmek, engelleri aşmak ve bölümü tamamlamaktır.Her seviye yeni düzenler, daha zorlu dizilimler ve daha karmaşık tıkanmalar sunar.
+        </p>
+
+        <p>
+          Oynanış; renk eşleştirme, mantık yürütme, hafıza kullanımı ve doğru zamanlamayı bir arada harmanlar.2000’den fazla seviye, her oyuncunun becerilerini test eder — başlangıçta kolay, ilerledikçe şaşırtıcı derecede zorlayıcı.
+        </p>
+
+        <p>
+          Peki siz, en karmaşık küp sıkışmalarını bile çözebilecek zihin hızına ve stratejik bakışa sahip misiniz?
+        </p>
+
+        <p class="cta-text">
+          <strong>
+            Düşün. Eşleştir. Panoyu temizle — Jelly Sort 3D’de ustalık kazan.
+          </strong>
+        </p>
+
+        <a
+                class="steam-btn"
+                href="https://play.google.com/store/apps/details?id=com.SM.DerbyForever2&hl=tr"
+                target="_blank"
+        >
+          <img alt="Pobierz na Google Play" src="./assets/play.svg" />
+        </a>
+
+      </div>
+      <div class="description-side-column">
+        <div class="side-image-wrapper">
+          <img src="./assets/2.png" alt="Jelly Sort 3D – Cube Jam" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- Facts Section -->
+  <section class="facts" id="fapte">
+    <div class="facts-cube fc-1"></div>
+    <div class="facts-cube fc-2"></div>
+    <div class="facts-cube fc-3"></div>
+    <div class="container">
+      <h2>OYUN ÖZELLİKLERİ:</h2>
+      <div class="facts-grid">
+        <div class="fact-card">
+          <div class="fact-icon">
+            <img alt="Jelly Sort 3D – Cube Jam" src="./assets/1.1.svg" />
+          </div>
+          <h3>2000+ zorlu seviye</h3>
+          <p>
+            Her bölüm farklı bir düzenle gelir. Kolaydan başlayarak uzman seviyesine kadar uzanan zengin içerik.
+          </p>
+        </div>
+        <div class="fact-card">
+          <div class="fact-icon">
+            <img alt="Jelly Sort 3D – Cube Jam" src="./assets/1.1.svg" />
+          </div>
+          <h3>İlerledikçe ödüller kazanın</h3>
+          <p>
+            Başarı sağladıkça ekstra ödüller ve bonuslar açılır.
+          </p>
+        </div>
+        <div class="fact-card">
+          <div class="fact-icon">
+            <img alt="Jelly Sort 3D – Cube Jam" src="./assets/1.1.svg" />
+          </div>
+          <h3>Basit oynanış, derin strateji</h3>
+          <p>
+            Tek dokunuşla kontrol, ancak gerçek ustalık düşünme yeteneği ister.
+          </p>
+        </div>
+        <div class="fact-card">
+          <div class="fact-icon">
+            <img alt="Jelly Sort 3D – Cube Jam" src="./assets/1.1.svg" />
+          </div>
+          <h3>Mükemmel tasarım ve ses efektleri</h3>
+          <p>
+            Yumuşak animasyonlar, güzel parçacık efektleri ve huzurlu sesler.
+          </p>
+        </div>
+        <div class="fact-card">
+          <div class="fact-icon">
+            <img alt="Jelly Sort 3D – Cube Jam" src="./assets/1.1.svg" />
+          </div>
+          <h3>Tüm oyuncular için uygun</h3>
+          <p>
+            Hem çocuklar hem yetişkinler için rahatlatıcı ama zihin açıcı bulmacalar.
+          </p>
+        </div>
+      </div>
+      <div class="steam-download">
+        <a class="steam-btn"
+           href="https://play.google.com/store/apps/details?id=com.SM.DerbyForever2&hl=tr"
+           target="_blank">
+          <img alt="Pobierz" src="./assets/play.svg" />
+        </a>
+      </div>
+      <div class="reviews">
+
+        <div class="review-card">
+          <p>
+            “2000’den fazla seviye… Durmadan oynuyorum. Gerçekten bağımlılık yapıyor.”
+          </p>
+          <div class="stars">★ ★ ★ ★ ★</div>
+          <span class="reviewer">Emre K., İstanbul</span>
+        </div>
+
+        <div class="review-card">
+          <p>
+            “Hem rahatlatıcı hem zekâ çalıştırıcı. Tam aradığım türden bir bulmaca oyunu!”
+          </p>
+          <div class="stars">★ ★ ★ ★ ★</div>
+          <span class="reviewer">Melisa Y., İzmir</span>
+        </div>
+
+        <div class="review-card">
+          <p>
+            “Gerçek mantık ve dikkat gerektiren bulmacaları seviyorsanız, bu oyun tam size göre.”
+          </p>
+          <div class="stars">★ ★ ★ ★ ★</div>
+          <span class="reviewer">Ayşe D., Ankara</span>
+        </div>
+
+        <div class="review-card">
+          <p>
+            “Renk eşleştirme hiç bu kadar eğlenceli olmamıştı! Seviyeler ilerledikçe zorluk mükemmel artıyor.”
+          </p>
+          <div class="stars">★ ★ ★ ★ ★</div>
+          <span class="reviewer">Selin A., Bursa</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <!-- Features Section -->
+  <section class="features" id="galerie">
+    <div class="feature-cube fc-a"></div>
+    <div class="feature-cube fc-b"></div>
+    <div class="feature-cube fc-c"></div>
+
+    <div class="container">
+
+      <h2>BİLGİLER:</h2>
+      <div class="gallery-images">
+        <div class="gallery-item gi-big">
+          <img alt="Jelly Sort 3D – Cube Jam Screenshot 1" src="./assets/2.1.png" />
+        </div>
+
+        <div class="gallery-item gi-v">
+          <img alt="Jelly Sort 3D – Cube Jam Screenshot 2" src="./assets/2.2.png" />
+        </div>
+
+        <div class="gallery-item gi-h">
+          <img alt="Jelly Sort 3D – Cube Jam Screenshot 3" src="./assets/2.3.png" />
+        </div>
+
+        <div class="gallery-item gi-sq">
+          <img alt="Jelly Sort 3D – Cube Jam Screenshot 4" src="./assets/1.png" />
+        </div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img alt="Jelly Sort 3D – Cube Jam" src="./assets/1.1.svg" />
+          </div>
+          <h3>120’den fazla ülkede oynanıyor</h3>
+          <p>
+            Her gün büyüyen bulmaca sever topluluk yeni desenler ve çözümler keşfediyor.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img alt="Jelly Sort 3D – Cube Jam" src="./assets/1.1.svg" />
+          </div>
+          <h3>En popüler mobil bulmaca oyunlarından biri</h3>
+          <p>
+            Basit mekanik + derin mantık = mükemmel mobil bulmaca deneyimi.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img alt="Jelly Sort 3D – Cube Jam" src="./assets/1.1.svg" />
+          </div>
+          <h3>Yüzlerce özel düzen ve gizli çözümler</h3>
+          <p>
+            Her aşama farklı düşünme yöntemleri gerektirir — yaratıcılığı ödüllendirir.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img alt="Jelly Sort 3D – Cube Jam" src="./assets/1.1.svg" />
+          </div>
+          <h3>Ortalama oyun süresi: 2–5 dakika</h3>
+          <p>
+            Hem kısa molalar hem uzun zihin egzersizleri için ideal.
+          </p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <img alt="Jelly Sort 3D – Cube Jam" src="./assets/1.1.svg" />
+          </div>
+          <h3>%94 olumlu değerlendirme</h3>
+          <p>
+            Oyuncular, kolay kontrolleri, temiz tasarımı ve akıllı seviye yapısını övüyor.
+          </p>
+        </div>
+      </div>
+      <div class="steam-download">
+        <a class="steam-btn"
+           href="https://play.google.com/store/apps/details?id=com.SM.DerbyForever2&hl=tr"
+           target="_blank"
+        >
+          <img alt="Pobierz grę" src="./assets/play.svg" />
+        </a>
+      </div>
+
+    </div>
+  </section>
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="contact-cube cc-1"></div>
+    <div class="contact-cube cc-2"></div>
+    <div class="contact-cube cc-3"></div>
+
+    <div class="contact-content">
+      <div class="contact-info">
+        <h2>İLETİŞİM</h2>
+        <p>
+          Sorularınız mı var veya geri bildirim mi göndermek istiyorsunuz? Jelly Sort 3D ekibimiz size yardımcı olmaktan memnuniyet duyar.
+        </p>
+        <div class="contact-details">
+          <p><strong>Email:</strong> support@Curricuovasystems.tr</p>
+          <p><strong>Konum:</strong>Curricuovasystems, İstanbul, Türkiye</p>
+        </div>
+        <a class="steam-btn"
+           href="https://play.google.com/store/apps/details?id=com.SM.DerbyForever2&hl=tr"
+           target="_blank"
+        >
+          <img alt="Pobierz grę" src="./assets/play.svg" />
+        </a>
+      </div>
+      <div class="contact-form">
+        <form id="contact-form">
+          <input name="name" placeholder="Ad" required type="text" />
+          <input name="email" placeholder="E-mail" required type="email" />
+          <input name="phone" placeholder="Telefon Numarası" type="tel" />
+          <button type="submit">Gönder</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-cube fc1"></div>
+    <div class="footer-cube fc2"></div>
+    <div class="footer-cube fc3"></div>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img alt="Curricuovasystems" src="./assets/main-logo.png" />
+        <span>Curricuovasystems</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="#hero">Ana Sayfa</a>
+        <a href="#descriere">Açıklama</a>
+        <a href="#galerie">Galeri</a>
+        <a href="#fapte">Bilgiler</a>
+        <a href="#contact">İletişim</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Curricuovasystems – Tüm hakları saklıdır</span>
+      <a href="./privacy.html">Gizlilik Politikası</a>
+      <a href="./terms.html">Kullanım Şartları</a>
+      <a href="./cookie.html">Çerez Politikası</a>
+    </div>
+  </footer>
+
+  <script src="./index.js"></script>
+  </body>
+</html>
